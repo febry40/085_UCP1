@@ -1,0 +1,7 @@
+{
+  "name": "perpustakaan",
+  "version": "1.0.0",
+  "description": "API CRUD sederhana untuk tabel perpustakaan (Node.js + Express + MySQL)",
+  "main": "index.js",
+  
+}
